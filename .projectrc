@@ -1,7 +1,7 @@
 {
   "name": "sushi-express",
-  "port": 3004,
+  "port": 3010,
   "domain": "sushi-express.pxopenclaw.com",
   "git": "https://github.com/pixegami-agent/sushi-express",
-  "status": "scaffolded"
+  "status": "deploying"
 }
